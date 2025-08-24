@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Birthday Letter</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+      font-family: Georgia, serif;
+    }
+
+    /* Phone frame */
+    .phone {
+      width: 320px;
+      height: 600px;
+      background: #fff;
+      border: 10px solid #333;
+      border-radius: 40px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+      overflow: hidden;
+      position: relative;
+    }
+
+    /* Scrolling text (letter style) */
+    .scrolling-text {
+      position: absolute;
+      width: 100%;
+      animation: scroll-up 28s linear forwards;
+      text-align: justify;
+      /* padding: 10px 10px;  */
+      font-size: 16px;
+      color: #444;
+      line-height: 1.7;
+    }
+
+    @keyframes scroll-up {
+      from { transform: translateY(100%); }
+      to { transform: translateY(-100%); }
+    }
+
+    /* Shuffle text container */
+    .happy-bday {
+      position: absolute;
+      bottom: 40%;
+      width: 100%;
+      text-align: center;
+      font-size: 22px;
+      font-weight: bold;
+      letter-spacing: 1px;
+      color: #ff4081;
+    }
+
+    .happy-bday span {
+      position: absolute;
+      width: 100%;
+      left: 0;
+      opacity: 0;
+      animation: fade-text 6s infinite;
+    }
+
+    .happy-bday .msg1 {
+      animation-delay: 0s;
+    }
+
+    .happy-bday .msg2 {
+      animation-delay: 3s; /* half of 6s so they alternate */
+    }
+
+    @keyframes fade-text {
+      0% { opacity: 0; transform: scale(0.8); }
+      20% { opacity: 1; transform: scale(1.2); }
+      50% { opacity: 0; transform: scale(0.8); }
+      100% { opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="phone">
+    <div class="scrolling-text">
+      <p>Hey, see who has her birthday today 🎉</p>
+      <p>I know I didn’t follow your write-ups from the very beginning of August, but joining halfway was such a blessing and every word was pleasing and soothing to read.</p>
+      <p>You have been an amazing sister and friend over the years, and I must say, you’re truly a blessing to everyone around you.</p>
+      <p>I love your spark, your energy, and the way you never stop encouraging people. You always see the good in others, and that’s a rare gift. 💕</p>
+      <p>I’m not here to motivate you (plssssssssss✌️), but I want you to know your efforts are seen, they are valued, and they will surely pay off.</p>
+      <p>May this year bring you joy, peace, fulfillment, and countless reasons to smile. Keep shining, keep inspiring, and keep being the amazing soul that you are.</p>
+      <p>With love always ❤️</p>
+    </div>
+
+    <!-- Alternating messages -->
+    <div class="happy-bday">
+      <span class="msg1"> Happy Birthday Bikka 💕</span>
+      <span class="msg2"> Irumole wey dey chop rice 🙌</span>
+    </div>
+  </div>
+</body>
+</html>
+
